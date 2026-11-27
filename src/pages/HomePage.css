@@ -1,0 +1,54 @@
+/* General layout */
+ion-content {
+    --background: #f0f0f0;
+}
+
+/* Ticket Card Styling */
+.ticket-card {
+    margin: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Remove border-radius for ticket card */
+.ticket-card {
+    border-radius: 0; /* Remove rounded corners */
+}
+
+/* Image styling */
+.ticket-image {
+    width: 100%;
+    height: auto; /* Adjust height to maintain aspect ratio */
+    object-fit: cover;
+}
+
+/* Card Header Styling */
+.ticket-card ion-card-header {
+    padding: 16px;
+}
+
+/* Adjust text color for visibility */
+.ticket-card ion-card-title,
+.ticket-card ion-card-subtitle,
+.ticket-card ion-card-content {
+    color: white; /* Ensure text is visible against background colors */
+}
+
+/* Sliding Option Buttons */
+ion-item-options {
+    --background: #007aff;
+    --color: #fff;
+}
+
+ion-item-option {
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Responsive Grid for Other Tickets */
+ion-grid {
+    padding: 16px;
+}
+
+ion-col ion-card {
+    margin-bottom: 20px;
+}
